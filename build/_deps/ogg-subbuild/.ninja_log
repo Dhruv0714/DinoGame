@@ -1,0 +1,21 @@
+# ninja log v7
+1	15	1789772367837527601	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	df20cd4927bba417
+1	15	1789772367837527601	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	df20cd4927bba417
+15	1262	1789772369084726209	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	526d395bcb46df7a
+15	1262	1789772369084726209	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	526d395bcb46df7a
+1262	1293	1789772369085341667	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	b9c94d8df2b0e63
+1262	1293	1789772369085341667	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	b9c94d8df2b0e63
+1293	1307	1789772369129301938	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	19a8265752da2add
+1293	1307	1789772369129301938	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	19a8265752da2add
+1307	1319	1789772369141441879	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	abde1d87d026a7a4
+1307	1319	1789772369141441879	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	abde1d87d026a7a4
+1319	1331	1789772369153673778	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	dad16abf429f6dc1
+1319	1331	1789772369153673778	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	dad16abf429f6dc1
+1331	1344	1789772369166226844	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	d0550da824133542
+1331	1344	1789772369166226844	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	d0550da824133542
+1344	1356	1789772369178404035	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	aaf728d6bdc21639
+1344	1356	1789772369178404035	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	aaf728d6bdc21639
+1356	1373	1789772369195058178	CMakeFiles/ogg-populate-complete	cff6ab4933e08f6b
+1356	1373	1789772369195058178	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	cff6ab4933e08f6b
+1356	1373	1789772369195058178	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete	cff6ab4933e08f6b
+1356	1373	1789772369195058178	/Users/dhruvshah/Documents/Dino/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	cff6ab4933e08f6b

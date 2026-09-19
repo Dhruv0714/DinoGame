@@ -1,0 +1,21 @@
+# ninja log v7
+0	14	1789772350511678763	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	a333d22e6f9c0e8f
+0	14	1789772350511678763	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	a333d22e6f9c0e8f
+14	8023	1789772358520210838	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	98825581c054b71c
+14	8023	1789772358520210838	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	98825581c054b71c
+8023	8055	1789772358520963212	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	72bc17c3cf5a08c6
+8023	8055	1789772358520963212	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	72bc17c3cf5a08c6
+8055	8067	1789772358564485275	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	7d24f2d41faefe0e
+8055	8067	1789772358564485275	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	7d24f2d41faefe0e
+8067	8079	1789772358576091259	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	5dff62a040e80177
+8067	8079	1789772358576091259	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	5dff62a040e80177
+8079	8091	1789772358588699907	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	d562a1ccdcc37052
+8079	8091	1789772358588699907	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	d562a1ccdcc37052
+8091	8107	1789772358604429260	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	bb53e7be1619bcec
+8091	8107	1789772358604429260	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	bb53e7be1619bcec
+8107	8120	1789772358617705699	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	6ff75615b3bcbebb
+8107	8120	1789772358617705699	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	6ff75615b3bcbebb
+8120	8137	1789772358634973717	CMakeFiles/sfml-populate-complete	e430162106ff53d6
+8120	8137	1789772358634973717	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	e430162106ff53d6
+8120	8137	1789772358634973717	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	e430162106ff53d6
+8120	8137	1789772358634973717	/Users/dhruvshah/Documents/Dino/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	e430162106ff53d6

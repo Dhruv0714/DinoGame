@@ -1,0 +1,21 @@
+# ninja log v7
+0	15	1789772376241937948	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	1058fc06131a87d0
+0	15	1789772376241937948	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	1058fc06131a87d0
+15	2106	1789772378332916070	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	9c2d631563e836e
+15	2106	1789772378332916070	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	9c2d631563e836e
+2106	2138	1789772378333531069	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	34b91dd62cdb4353
+2106	2138	1789772378333531069	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	34b91dd62cdb4353
+2138	2155	1789772378382120834	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	d88cf1b28e8fae4d
+2138	2155	1789772378382120834	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	d88cf1b28e8fae4d
+2155	2167	1789772378394762399	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	8e479e2e4b7cc2b1
+2155	2167	1789772378394762399	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	8e479e2e4b7cc2b1
+2167	2189	1789772378415948452	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	9427f5051c8c47a0
+2167	2189	1789772378415948452	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	9427f5051c8c47a0
+2189	2209	1789772378436272549	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	4d887d45ee486822
+2189	2209	1789772378436272549	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	4d887d45ee486822
+2209	2224	1789772378451497152	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	671ce87c0b7f0b9
+2209	2224	1789772378451497152	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	671ce87c0b7f0b9
+2224	2242	1789772378469260544	CMakeFiles/vorbis-populate-complete	ac5e09ea783308c3
+2224	2242	1789772378469260544	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ac5e09ea783308c3
+2224	2242	1789772378469260544	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	ac5e09ea783308c3
+2224	2242	1789772378469260544	/Users/dhruvshah/Documents/Dino/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	ac5e09ea783308c3

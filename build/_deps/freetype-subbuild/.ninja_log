@@ -1,0 +1,21 @@
+# ninja log v7
+0	13	1789772359508177689	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	a6732e901d62751c
+0	13	1789772359508177689	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	a6732e901d62751c
+13	7867	1789772367362005774	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	72685661ab3159d
+13	7867	1789772367362005774	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	72685661ab3159d
+7867	7900	1789772367362822481	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	96d2f96741412976
+7867	7900	1789772367362822481	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	96d2f96741412976
+7900	7915	1789772367410716413	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	99e5ecd4b9fd0ba7
+7900	7915	1789772367410716413	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	99e5ecd4b9fd0ba7
+7915	7928	1789772367423859895	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	d5dadd3cdaaddc9e
+7915	7928	1789772367423859895	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	d5dadd3cdaaddc9e
+7928	7942	1789772367437002959	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	bc77292a488ccb11
+7928	7942	1789772367437002959	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	bc77292a488ccb11
+7942	7955	1789772367450161857	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	d2d857de13a02735
+7942	7955	1789772367450161857	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	d2d857de13a02735
+7955	7968	1789772367463063798	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	66836f49f0aa0a17
+7955	7968	1789772367463063798	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	66836f49f0aa0a17
+7968	7989	1789772367483563768	CMakeFiles/freetype-populate-complete	4eabbd1a089ff0a9
+7968	7989	1789772367483563768	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	4eabbd1a089ff0a9
+7968	7989	1789772367483563768	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete	4eabbd1a089ff0a9
+7968	7989	1789772367483563768	/Users/dhruvshah/Documents/Dino/build/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	4eabbd1a089ff0a9
