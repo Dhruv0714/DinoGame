@@ -1,6 +1,7 @@
 #ifndef OBSTACLE_H
 #define OBSTACLE_H
 
+#include <array>
 #include <SFML/Graphics.hpp>
 
 class Obstacle {
@@ -10,9 +11,11 @@ public:
         BIRD
     };
     
-    Obstacle(float x, float y, ObstacleType type, float speed, const sf::Texture& tx);
+    Obstacle(float x, float y, ObstacleType type, float speed,
+             const sf::Texture& cactusTexture,
+             const std::array<sf::Texture, 4>& birdFrames);
     
-    void update(float gameSpeed);
+    void update(float gameSpeed, float deltaTime);
     void draw(sf::RenderWindow& window);
     
     sf::FloatRect getBounds() const;
@@ -28,7 +31,13 @@ private:
     ObstacleType type;
     
     sf::RectangleShape shape;
+    const std::array<sf::Texture, 4>* birdFrames;
     sf::Sprite obs;
+    float animationTimer;
+    unsigned int currentFrame;
+    float spriteOffsetY;
+
+    void setBirdFrame(unsigned int frameIndex);
 };
 
 #endif // OBSTACLE_H

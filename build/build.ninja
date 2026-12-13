@@ -99,6 +99,17 @@ build CMakeFiles/DinoRunner.dir/src/Obstacle.cpp.o: CXX_COMPILER__DinoRunner_uns
   TARGET_PDB = DinoRunner.pdb
   TARGET_SUPPORT_DIR = CMakeFiles/DinoRunner.dir
 
+build CMakeFiles/DinoRunner.dir/src/Coins.cpp.o: CXX_COMPILER__DinoRunner_unscanned_ /Users/dhruvshah/Documents/Dino/src/Coins.cpp || cmake_object_order_depends_target_DinoRunner
+  DEFINES = -DSFML_STATIC
+  DEP_FILE = CMakeFiles/DinoRunner.dir/src/Coins.cpp.o.d
+  FLAGS = -std=gnu++17 -arch arm64
+  INCLUDES = -I/Users/dhruvshah/Documents/Dino/include -I/Users/dhruvshah/Documents/Dino/build/_deps/sfml-src/include
+  OBJECT_DIR = CMakeFiles/DinoRunner.dir
+  OBJECT_FILE_DIR = CMakeFiles/DinoRunner.dir/src
+  TARGET_COMPILE_PDB = CMakeFiles/DinoRunner.dir/
+  TARGET_PDB = DinoRunner.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles/DinoRunner.dir
+
 build CMakeFiles/DinoRunner.dir/src/ScoreManager.cpp.o: CXX_COMPILER__DinoRunner_unscanned_ /Users/dhruvshah/Documents/Dino/src/ScoreManager.cpp || cmake_object_order_depends_target_DinoRunner
   DEFINES = -DSFML_STATIC
   DEP_FILE = CMakeFiles/DinoRunner.dir/src/ScoreManager.cpp.o.d
@@ -140,7 +151,7 @@ build CMakeFiles/DinoRunner.dir/src/CollisionDetector.cpp.o: CXX_COMPILER__DinoR
 #############################################
 # Link the executable DinoRunner
 
-build DinoRunner: CXX_EXECUTABLE_LINKER__DinoRunner_ CMakeFiles/DinoRunner.dir/main.cpp.o CMakeFiles/DinoRunner.dir/src/Game.cpp.o CMakeFiles/DinoRunner.dir/src/Dinosaur.cpp.o CMakeFiles/DinoRunner.dir/src/Ground.cpp.o CMakeFiles/DinoRunner.dir/src/Obstacle.cpp.o CMakeFiles/DinoRunner.dir/src/ScoreManager.cpp.o CMakeFiles/DinoRunner.dir/src/InputHandler.cpp.o CMakeFiles/DinoRunner.dir/src/CollisionDetector.cpp.o | _deps/sfml-build/lib/libsfml-graphics.a _deps/sfml-build/lib/libsfml-audio.a _deps/sfml-build/lib/libsfml-window.a /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework _deps/sfml-build/lib/libfreetype.a _deps/sfml-build/lib/libsfml-system.a _deps/sfml-build/lib/libvorbisfile.a _deps/sfml-build/lib/libvorbisenc.a _deps/sfml-build/lib/libvorbis.a _deps/sfml-build/lib/libFLAC.a _deps/sfml-build/lib/libogg.a || _deps/sfml-build/lib/libFLAC.a _deps/sfml-build/lib/libfreetype.a _deps/sfml-build/lib/libogg.a _deps/sfml-build/lib/libsfml-audio.a _deps/sfml-build/lib/libsfml-graphics.a _deps/sfml-build/lib/libsfml-system.a _deps/sfml-build/lib/libsfml-window.a _deps/sfml-build/lib/libvorbis.a _deps/sfml-build/lib/libvorbisenc.a _deps/sfml-build/lib/libvorbisfile.a
+build DinoRunner: CXX_EXECUTABLE_LINKER__DinoRunner_ CMakeFiles/DinoRunner.dir/main.cpp.o CMakeFiles/DinoRunner.dir/src/Game.cpp.o CMakeFiles/DinoRunner.dir/src/Dinosaur.cpp.o CMakeFiles/DinoRunner.dir/src/Ground.cpp.o CMakeFiles/DinoRunner.dir/src/Obstacle.cpp.o CMakeFiles/DinoRunner.dir/src/Coins.cpp.o CMakeFiles/DinoRunner.dir/src/ScoreManager.cpp.o CMakeFiles/DinoRunner.dir/src/InputHandler.cpp.o CMakeFiles/DinoRunner.dir/src/CollisionDetector.cpp.o | _deps/sfml-build/lib/libsfml-graphics.a _deps/sfml-build/lib/libsfml-audio.a _deps/sfml-build/lib/libsfml-window.a /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework _deps/sfml-build/lib/libfreetype.a _deps/sfml-build/lib/libsfml-system.a _deps/sfml-build/lib/libvorbisfile.a _deps/sfml-build/lib/libvorbisenc.a _deps/sfml-build/lib/libvorbis.a _deps/sfml-build/lib/libFLAC.a _deps/sfml-build/lib/libogg.a || _deps/sfml-build/lib/libFLAC.a _deps/sfml-build/lib/libfreetype.a _deps/sfml-build/lib/libogg.a _deps/sfml-build/lib/libsfml-audio.a _deps/sfml-build/lib/libsfml-graphics.a _deps/sfml-build/lib/libsfml-system.a _deps/sfml-build/lib/libsfml-window.a _deps/sfml-build/lib/libvorbis.a _deps/sfml-build/lib/libvorbisenc.a _deps/sfml-build/lib/libvorbisfile.a
   FLAGS = -arch arm64
   LINK_FLAGS = -Wl,-search_paths_first -Wl,-headerpad_max_install_names
   LINK_LIBRARIES = _deps/sfml-build/lib/libsfml-graphics.a  _deps/sfml-build/lib/libsfml-audio.a  _deps/sfml-build/lib/libsfml-window.a  -ObjC  -framework OpenGL  -framework Foundation  -framework AppKit  -framework IOKit  -framework Carbon  _deps/sfml-build/lib/libfreetype.a  _deps/sfml-build/lib/libsfml-system.a  _deps/sfml-build/lib/libvorbisfile.a  _deps/sfml-build/lib/libvorbisenc.a  _deps/sfml-build/lib/libvorbis.a  _deps/sfml-build/lib/libFLAC.a  _deps/sfml-build/lib/libogg.a  -lm

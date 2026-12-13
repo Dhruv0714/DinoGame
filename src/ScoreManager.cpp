@@ -17,6 +17,7 @@ ScoreManager::ScoreManager()
     gameOverText.setFillColor(sf::Color(160, 40, 40));
     gameOverText.setString("GAME OVER - Press R to restart");
     gameOverText.setPosition({210.0f, 150.0f});
+    refreshScoreText();
 }
 
 void ScoreManager::addPoints(int points) {
@@ -24,6 +25,7 @@ void ScoreManager::addPoints(int points) {
     if (score > highScore) {
         highScore = score;
     }
+    refreshScoreText();
 }
 
 void ScoreManager::update(float deltaTime) {
@@ -32,8 +34,6 @@ void ScoreManager::update(float deltaTime) {
         addPoints(static_cast<int>(pointsCounter * 10.0f));
         pointsCounter = 0.0f;
     }
-    scoreText.setString("Score: " + std::to_string(score));
-    highScoreText.setString("Best: " + std::to_string(highScore));
 }
 
 void ScoreManager::draw(sf::RenderWindow& window) {
@@ -48,6 +48,12 @@ void ScoreManager::drawGameOver(sf::RenderWindow& window) {
 void ScoreManager::reset() {
     score = 0;
     pointsCounter = 0.0f;
+    refreshScoreText();
+}
+
+void ScoreManager::refreshScoreText() {
+    scoreText.setString("Score: " + std::to_string(score));
+    highScoreText.setString("Best: " + std::to_string(highScore));
 }
 
 bool ScoreManager::loadFont() {

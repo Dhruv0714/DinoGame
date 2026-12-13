@@ -17,6 +17,7 @@ add_executable(DinoRunner
     src/Dinosaur.cpp
     src/Ground.cpp
     src/Obstacle.cpp
+    src/Coins.cpp
     src/ScoreManager.cpp
     src/InputHandler.cpp
     src/CollisionDetector.cpp

@@ -27,6 +27,7 @@ private:
     sf::Text gameOverText;
     
     bool loadFont();
+    void refreshScoreText();
 };
 
 #endif // SCORE_MANAGER_H

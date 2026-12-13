@@ -1,6 +1,7 @@
 #ifndef GAME_H
 #define GAME_H
 
+#include <array>
 #include <SFML/Graphics.hpp>
 #include <vector>
 #include <memory>
@@ -12,6 +13,7 @@
 #include "ScoreManager.h"
 #include "InputHandler.h"
 #include "CollisionDetector.h"
+#include "Coins.h"
 using namespace std;
 class Game {
 private:
@@ -35,20 +37,26 @@ private:
     InputHandler inputHandler;
     CollisionDetector collisionDetector;
     vector<Obstacle> obstacles;
+    vector<Coins> coins;
     sf::Texture cactusTexture;
-    sf::Texture birdTexture;
+    std::array<sf::Texture, 4> birdFrameTextures;
+    std::array<sf::Texture, 8> coinFrameTextures;
     
     // Timing
     sf::Clock gameClock;
     float obstacleSpawnTimer;
     float obstacleSpawnInterval;
+    float coinSpawnTimer;
+    float coinSpawnInterval;
     sf::Music dino_collide;
+    sf::Music coin_collect;
     
     // Methods
     void handleInput();
     void update(float deltaTime);
     void render();
     void spawnObstacle();
+    void spawnCoins();
     void restart();
 
 public:

@@ -1,6 +1,7 @@
 #ifndef DINOSAUR_H
 #define DINOSAUR_H
 
+#include <array>
 #include <SFML/Graphics.hpp>
 #include <SFML/Audio.hpp>
 
@@ -14,9 +15,15 @@ private:
     float groundLevel;
     
     sf::RectangleShape shape;
-    sf::Texture texture;
+    std::array<sf::Texture, 6> textures;
+    std::array<unsigned int, 6> frameBottomPaddingPixels{};
     sf::Sprite sprite;
     sf::Music jump_sound;
+    float animationTimer;
+    unsigned int currentFrame;
+
+    void setFrame(unsigned int frameIndex);
+    void positionSprite();
 
 public:
     Dinosaur(float x = 50.0f, float y = 250.0f);
